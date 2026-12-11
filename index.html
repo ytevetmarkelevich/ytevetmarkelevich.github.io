@@ -5,94 +5,73 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yonatan Tevet-Markelevich</title>
   <meta name="description" content="Mechanical and industrial engineering student at UMass Amherst and president of the UMass Robotics Club.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b85a00'/><path d='M9 8l7 9 7-9M16 17v8' fill='none' stroke='white' stroke-width='3.5'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233C6E71'/><path d='M9 8l7 9 7-9M16 17v8' fill='none' stroke='white' stroke-width='3.5'/></svg>">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
-    <a class="name" href="#">Yonatan Tevet-Markelevich</a>
-    <nav>
-      <a href="#robotics-club">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="intro">
+    <div class="wrap">
       <div>
-        <h1>I build robots, and run the teams that build them.</h1>
+        <h1>Yonatan Tevet-Markelevich</h1>
+        <p class="statement">I build robots, and run the teams that build them.</p>
         <p>I study mechanical and industrial engineering at UMass Amherst, where I’m president of the UMass Robotics Club and a research assistant in the Human Robot Systems Lab.</p>
       </div>
       <img src="images/yonatan.webp" width="576" height="720" alt="Portrait of Yonatan Tevet-Markelevich">
-    </section>
+    </div>
+  </header>
 
-    <section class="section" id="robotics-club">
-      <h2>UMass Robotics Club</h2>
-      <div>
-        <article class="project">
-          <figure class="drawing">
-            <img src="images/quadruped.webp" width="1400" height="951" alt="CAD model of a four-legged robot with a lattice-sided aluminum body and orange joints">
-          </figure>
-          <h3>Quadruped robot body</h3>
-          <p class="meta">Onshape, SolidWorks, 3D printing, CNC</p>
-          <p>The body for the club’s four-legged robot, a low-cost base for future robotics research. I set the design constraints, modeled it in Onshape and checked its strength in SolidWorks. We prototyped with 3D prints and machined the final parts from aluminum, then I documented the design for the team that took it over.</p>
-        </article>
-
-        <article class="project">
-          <figure>
-            <img src="images/club.webp" width="1200" height="900" loading="lazy" alt="Members of the UMass Robotics Club at a general body meeting">
-          </figure>
-          <h3>Leading the club</h3>
-          <p class="meta">President, spring 2026 to present. Fundraising co-chair, 2025 to 2026.</p>
-          <p>The club has grown by 200%, doubled its number of projects and raised over $10,000 for research during my time as president. I set up the system that tracks schedules and owners across four teams and three projects, and work with faculty to connect the club with labs and classes.</p>
-        </article>
-
-        <article class="project">
-          <h3>Club brand and website</h3>
-          <p class="meta">Illustrator, Photoshop, HTML, CSS</p>
-          <p>A new visual identity and consistent messaging for the club, carried through to its website, which I work on with other members. <a href="https://umass-robotics-club.github.io/UMR-Website/">Visit the site</a></p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="other-projects">
-      <h2>Other projects</h2>
-      <div>
-        <article class="project">
-          <h3>Powered hip exoskeleton for running</h3>
-          <p class="meta">Human Robot Systems Lab, UMass Amherst. Fall 2026 to present.</p>
-          <p>I design and fabricate the exoskeleton in SolidWorks and 3D-printed parts, using feedback from wearers to make each version lighter and more comfortable. I also developed the human-subject trial protocol used to evaluate the hardware and its control software.</p>
-        </article>
-
-        <article class="project">
-          <h3>Adaptive robotic arm</h3>
-          <p class="meta">Enabling Engineering, Northeastern University. Summer 2024.</p>
-          <p>A prototype SCARA arm meant to let patients with disabilities join cooking activities, pouring and stirring at the press of one button. I led a group of four, working with the client over eight weeks, and wrote the three-axis control software in C++. <a href="https://github.com/Weepfrog/Adaptive-Arm">See the code</a></p>
-        </article>
-
-        <article class="project">
-          <h3>FRC RoboCon NE</h3>
-          <p class="meta">Founder. September 2024.</p>
-          <p>A conference for FIRST Robotics teams that I started in Newton, Massachusetts. The first event brought together 100 people from 16 organizations and five states, and attendees rated it 4.4 out of 5.</p>
-        </article>
-
-        <article class="project">
-          <h3>The LigerBots</h3>
-          <p class="meta">COO and project lead, FIRST Robotics team 2877. 2021 to 2025.</p>
-          <p>I coordinated a build team of more than 50 people that designed and built a competition robot in under eight weeks and reached the 2024 World Championship. I also managed a budget of over $70,000 and oversaw the machine shop.</p>
-        </article>
-      </div>
+  <main class="wrap">
+    <section class="explore" id="projects">
+      <h2>Explore my projects</h2>
+      <p>Select a project to read more about it.</p>
+      <ul class="grid">
+        <li>
+          <a href="#quadruped" class="card" aria-haspopup="dialog">
+            <span class="frame drawing"><img src="images/quadruped.webp" width="1400" height="951" alt="CAD model of a four-legged robot with a lattice-sided aluminum body and orange joints"></span>
+            <div class="label">
+              <h3>Quadruped robot body</h3>
+              <span class="group">UMass Robotics Club</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#brand" class="card" aria-haspopup="dialog">
+            <span class="frame drawing"><img src="images/brand.webp" width="1200" height="900" loading="lazy" alt="UMass Robotics Club logo, with a robotic arm forming part of the letters UMR"></span>
+            <div class="label">
+              <h3>Club brand and website</h3>
+              <span class="group">UMass Robotics Club</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#exoskeleton" class="card" aria-haspopup="dialog">
+            <span class="frame"><span class="tile">Research in progress</span></span>
+            <div class="label">
+              <h3>Powered hip exoskeleton</h3>
+              <span class="group">Human Robot Systems Lab</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#arm" class="card" aria-haspopup="dialog">
+            <span class="frame"><img src="images/arm.webp" width="1200" height="900" loading="lazy" alt="The arm’s black 3D-printed wrist joint mounted on steel rods above a workbench"></span>
+            <div class="label">
+              <h3>Adaptive robotic arm</h3>
+              <span class="group">Enabling Engineering</span>
+            </div>
+          </a>
+        </li>
+      </ul>
     </section>
 
     <section class="section" id="about">
       <h2>About</h2>
-      <ul class="facts">
-        <li>B.S. in Mechanical Engineering and Industrial Engineering<span>UMass Amherst, expected May 2028. Minor in Engineering Management.</span></li>
-        <li>Robert and Deanna Hagerty Scholarship<span>For demonstrated excellence in robotics.</span></li>
-        <li>Tools I use<span>SolidWorks, Onshape, C++, Python, MATLAB, 3D printing, CNC manufacturing, Adobe Creative Cloud.</span></li>
-        <li>Languages<span>English and Hebrew.</span></li>
-      </ul>
+      <div class="bio">
+        <p>I’m a mechanical and industrial engineering student at UMass Amherst from Newton, MA, and president of the UMass Robotics Club, where I connect students with robotics research across Manning CICS and the Riccio College of Engineering.</p>
+        <p>I got seriously into robotics in high school and have pursued it ever since. My favorite parts are the machine shop, where I turn designs into real hardware, and brainstorming solutions with teammates. I hope to build a robotics career that also lets me work on the business side of engineering.</p>
+        <p>Outside robotics, I enjoy rock climbing, cooking and photography, and I work at the campus climbing gym.</p>
+      </div>
     </section>
 
     <section class="section" id="contact">
@@ -100,11 +79,77 @@
       <div class="links">
         <a href="mailto:ytevetmarkel@umass.edu">ytevetmarkel@umass.edu</a>
         <a href="https://www.linkedin.com/in/ytevetmarkelevich">LinkedIn</a>
-        <a href="https://github.com/ytevetmarkelevich">GitHub</a>
+        <a href="Yonatan-Tevet-Markelevich-Resume.pdf">Resume (PDF)</a>
       </div>
     </section>
   </main>
 
-  <footer>Yonatan Tevet-Markelevich, Greater Boston, MA</footer>
+  <footer class="wrap">Greater Boston, MA</footer>
+
+  <dialog id="quadruped" aria-labelledby="quadruped-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <div class="frame drawing"><img src="images/quadruped.webp" width="1400" height="951" loading="lazy" alt="CAD model of a four-legged robot with a lattice-sided aluminum body and orange joints"></div>
+      <h2 id="quadruped-title">Quadruped robot body</h2>
+      <p class="group">UMass Robotics Club. Onshape, SolidWorks, 3D printing, CNC.</p>
+      <p>The club is building a four-legged robot as a low-cost base for future robotics research. I designed its body, the frame that carries the legs, motors and electronics.</p>
+      <ul>
+        <li>Set the design constraints for a research platform on a tight budget</li>
+        <li>Modeled the body in Onshape and ran strength analysis in SolidWorks</li>
+        <li>Prototyped quickly with 3D prints, then machined the final parts from aluminum</li>
+        <li>Documented the design so a new team could take it over</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog id="brand" aria-labelledby="brand-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <div class="frame drawing"><img src="images/brand.webp" width="1200" height="900" loading="lazy" alt="UMass Robotics Club logo, with a robotic arm forming part of the letters UMR"></div>
+      <h2 id="brand-title">Club brand and website</h2>
+      <p class="group">UMass Robotics Club. Illustrator, Photoshop, HTML, CSS.</p>
+      <p>The club needed to look and sound like one organization everywhere people met it. I developed a visual identity and standard messaging, then carried them through to the website.</p>
+      <ul>
+        <li>Built a logo package with versions for print, web and dark backgrounds</li>
+        <li>Wrote a brand kit covering the club’s mission, values and messaging</li>
+        <li>Updated the website’s visuals and content, working with other members</li>
+      </ul>
+      <p><a href="https://umass-robotics-club.github.io/UMR-Website/">Visit the club website</a></p>
+    </div>
+  </dialog>
+
+  <dialog id="exoskeleton" aria-labelledby="exoskeleton-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <h2 id="exoskeleton-title">Powered hip exoskeleton</h2>
+      <p class="group">Human Robot Systems Lab. Fall 2026 to present.</p>
+      <p>A powered exoskeleton worn at the hips while running. I work on it as a research assistant in the Human Robot Systems Lab at UMass Amherst.</p>
+      <ul>
+        <li>Design and fabricate the hardware with SolidWorks and 3D printing</li>
+        <li>Use feedback from wearers to reduce weight and improve fit and comfort</li>
+        <li>Developed the human-subject trial protocol that evaluates the mechanical design and control software</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog id="arm" aria-labelledby="arm-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <div class="frame"><img src="images/arm.webp" width="1200" height="900" loading="lazy" alt="The arm’s black 3D-printed wrist joint mounted on steel rods above a workbench"></div>
+      <h2 id="arm-title">Adaptive robotic arm</h2>
+      <p class="group">Enabling Engineering. Northeastern University, summer 2024.</p>
+      <p>A client wanted patients with disabilities to be able to join in cooking. Our answer was a prototype SCARA arm meant to pour and stir when the user presses a single button. I led the group of four that built it over eight weeks.</p>
+      <ul>
+        <li>Worked with the client to scope what the arm had to do, with a $200 cost cap</li>
+        <li>Wrote the C++ control software for three motors: lift, sweep and wrist</li>
+        <li>Planned for standard adaptive buttons, which plug in through a headphone-style jack</li>
+        <li>Wrote assembly instructions, a setup guide and a list of open issues for the next team</li>
+      </ul>
+      <figure><img src="images/arm-wiring.webp" width="999" height="831" loading="lazy" alt="Wiring diagram connecting an Arduino Nano to three motor controllers"><figcaption>Wiring for the three motor controllers</figcaption></figure>
+      <p><a href="https://github.com/Weepfrog/Adaptive-Arm">See the code</a></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>
