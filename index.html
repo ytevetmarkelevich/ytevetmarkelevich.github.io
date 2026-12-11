@@ -7,7 +7,7 @@
   <meta name="description" content="Mechanical and industrial engineering student at UMass Amherst and president of the UMass Robotics Club.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233C6E71'/><path d='M9 8l7 9 7-9M16 17v8' fill='none' stroke='white' stroke-width='3.5'/></svg>">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <header class="top">
@@ -36,17 +36,8 @@
           </a>
         </li>
         <li>
-          <a href="#brand" class="card" aria-haspopup="dialog">
-            <span class="frame drawing"><img src="images/brand.webp" width="1200" height="900" loading="lazy" alt="UMass Robotics Club logo, with a robotic arm forming part of the letters UMR"></span>
-            <div class="label">
-              <h3>Club brand and website</h3>
-              <span class="group">UMass Robotics Club</span>
-            </div>
-          </a>
-        </li>
-        <li>
           <a href="#exoskeleton" class="card" aria-haspopup="dialog">
-            <span class="frame"><span class="tile">Research in progress</span></span>
+            <span class="frame"><img src="images/exoskeleton.webp" width="1050" height="726" loading="lazy" alt="CAD model of the hip exoskeleton: a slotted back plate with curved arms leading to a round actuator at each hip"></span>
             <div class="label">
               <h3>Powered hip exoskeleton</h3>
               <span class="group">Human Robot Systems Lab</span>
@@ -55,10 +46,37 @@
         </li>
         <li>
           <a href="#arm" class="card" aria-haspopup="dialog">
-            <span class="frame"><img src="images/arm.webp" width="1200" height="900" loading="lazy" alt="The arm’s black 3D-printed wrist joint mounted on steel rods above a workbench"></span>
+            <span class="frame"><img src="images/arm-full.webp" width="1400" height="1050" loading="lazy" alt="The assembled arm on a wooden board: a black base with three vertical rods, a blue control box, and an arm holding a red cup over a metal mixing bowl"></span>
             <div class="label">
               <h3>Adaptive robotic arm</h3>
-              <span class="group">Enabling Engineering</span>
+              <span class="group"></span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#brand" class="card" aria-haspopup="dialog">
+            <span class="frame"><img src="images/brand-board.webp" width="1500" height="1000" loading="lazy" alt="UMass Robotics Club brand board: the logo on light and dark backgrounds, the orange and grey color palette, and the Agency FB and Open Sans typefaces"></span>
+            <div class="label">
+              <h3>Club brand and website</h3>
+              <span class="group">UMass Robotics Club</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#first" class="card" aria-haspopup="dialog">
+            <span class="frame"><img src="images/first-robots.webp" width="1200" height="800" loading="lazy" alt="CAD models of Atlas, with a long telescoping arm, and Calliope, with an angled shooter"></span>
+            <div class="label">
+              <h3>Two FIRST robots</h3>
+              <span class="group">The LigerBots</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#cleanup" class="card" aria-haspopup="dialog">
+            <span class="frame"><img src="images/cleanup-bot.webp" width="1200" height="808" loading="lazy" alt="Cleanup Bot 9000, a small black robot with blue wheels, treads and a wide brush at the front"></span>
+            <div class="label">
+              <h3>Cleanup Bot 9000</h3>
+              <span class="group">The LigerBots</span>
             </div>
           </a>
         </li>
@@ -105,7 +123,7 @@
   <dialog id="brand" aria-labelledby="brand-title">
     <form method="dialog"><button class="close">Close</button></form>
     <div class="detail">
-      <div class="frame drawing"><img src="images/brand.webp" width="1200" height="900" loading="lazy" alt="UMass Robotics Club logo, with a robotic arm forming part of the letters UMR"></div>
+      <div class="frame"><img src="images/brand-board.webp" width="1500" height="1000" loading="lazy" alt="UMass Robotics Club brand board: the logo on light and dark backgrounds, the orange and grey color palette, and the Agency FB and Open Sans typefaces"></div>
       <h2 id="brand-title">Club brand and website</h2>
       <p class="group">UMass Robotics Club. Illustrator, Photoshop, HTML, CSS.</p>
       <p>The club needed to look and sound like one organization everywhere people met it. I developed a visual identity and standard messaging, then carried them through to the website.</p>
@@ -121,6 +139,7 @@
   <dialog id="exoskeleton" aria-labelledby="exoskeleton-title">
     <form method="dialog"><button class="close">Close</button></form>
     <div class="detail">
+      <div class="frame"><img src="images/exoskeleton.webp" width="1050" height="726" loading="lazy" alt="CAD model of the hip exoskeleton: a slotted back plate with curved arms leading to a round actuator at each hip"></div>
       <h2 id="exoskeleton-title">Powered hip exoskeleton</h2>
       <p class="group">Human Robot Systems Lab. Fall 2026 to present.</p>
       <p>A powered exoskeleton worn at the hips while running. I work on it as a research assistant in the Human Robot Systems Lab at UMass Amherst.</p>
@@ -135,7 +154,7 @@
   <dialog id="arm" aria-labelledby="arm-title">
     <form method="dialog"><button class="close">Close</button></form>
     <div class="detail">
-      <div class="frame"><img src="images/arm.webp" width="1200" height="900" loading="lazy" alt="The arm’s black 3D-printed wrist joint mounted on steel rods above a workbench"></div>
+      <div class="frame"><img src="images/arm-full.webp" width="1400" height="1050" loading="lazy" alt="The assembled arm on a wooden board: a black base with three vertical rods, a blue control box, and an arm holding a red cup over a metal mixing bowl"></div>
       <h2 id="arm-title">Adaptive robotic arm</h2>
       <p class="group">Enabling Engineering. Northeastern University, summer 2024.</p>
       <p>A client wanted patients with disabilities to be able to join in cooking. Our answer was a prototype SCARA arm meant to pour and stir when the user presses a single button. I led the group of four that built it over eight weeks.</p>
@@ -145,8 +164,59 @@
         <li>Planned for standard adaptive buttons, which plug in through a headphone-style jack</li>
         <li>Wrote assembly instructions, a setup guide and a list of open issues for the next team</li>
       </ul>
+      <figure class="narrow"><img src="images/arm-cad.webp" width="687" height="740" loading="lazy" alt="CAD model of the arm, showing the round base, lift rods, pivoting arm and wrist"><figcaption>CAD model of the base, lift, arm and wrist</figcaption></figure>
       <figure><img src="images/arm-wiring.webp" width="999" height="831" loading="lazy" alt="Wiring diagram connecting an Arduino Nano to three motor controllers"><figcaption>Wiring for the three motor controllers</figcaption></figure>
       <p><a href="https://github.com/Weepfrog/Adaptive-Arm">See the code</a></p>
+    </div>
+  </dialog>
+
+  <dialog id="first" aria-labelledby="first-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <h2 id="first-title">Two FIRST robots: Atlas and Calliope</h2>
+      <p class="group">The LigerBots, FIRST Robotics team 2877. 2023 and 2024.</p>
+      <p>Each winter, FIRST Robotics teams get a new game and a few weeks to build a robot that can play it. I worked on both of these robots with the LigerBots, my high school team.</p>
+
+      <h3>Atlas, 2023</h3>
+      <div class="frame"><img src="images/atlas.webp" width="1200" height="1066" loading="lazy" alt="CAD model of Atlas, a robot with blue bumpers and a long telescoping arm ending in a claw"></div>
+      <p>Built for Charged Up, a game about placing cones and cubes on a grid and balancing on a platform.</p>
+      <ul>
+        <li>Two-stage telescoping arm that reaches four feet beyond the frame</li>
+        <li>Custom 500:1 gearbox that pivots the arm through 80 degrees</li>
+        <li>Claw with powered wheels that grips game pieces and turns them the right way up</li>
+        <li>Swerve drive, with 25 pounds of steel down low to keep it from tipping</li>
+        <li>Finalist at the Greater Boston district event</li>
+      </ul>
+
+      <h3>Calliope, 2024</h3>
+      <div class="frame"><img src="images/calliope.webp" width="1200" height="903" loading="lazy" alt="CAD model of Calliope, a robot with blue bumpers and an angled shooter"></div>
+      <p>Built for Crescendo, a game about launching foam rings into goals. I coordinated a build team of more than 50 people that finished it in under eight weeks.</p>
+      <ul>
+        <li>Under-the-bumper intake feeding a 12-wheel shooter that could put spin on the ring</li>
+        <li>Two-stage elevator, angled at 30 degrees to reach outside the robot</li>
+        <li>Winch-driven climber, plus three cameras for positioning and finding rings</li>
+        <li>Finalist at the Bridgewater State district event, and played at the FIRST Championship</li>
+      </ul>
+      <p><a href="https://www.thebluealliance.com/team/2877/history">See the team’s competition record</a></p>
+    </div>
+  </dialog>
+
+  <dialog id="cleanup" aria-labelledby="cleanup-title">
+    <form method="dialog"><button class="close">Close</button></form>
+    <div class="detail">
+      <div class="frame"><img src="images/cleanup-bot.webp" width="1200" height="808" loading="lazy" alt="Cleanup Bot 9000, a small black robot with blue wheels, treads and a wide brush at the front"></div>
+      <h2 id="cleanup-title">Cleanup Bot 9000</h2>
+      <p class="group">The LigerBots. Started summer 2022.</p>
+      <p>A small remote-controlled robot that picks up litter, built with a group of LigerBots teammates as a proof of concept for automating trash cleanup in our community. We designed it in Onshape and 3D-printed dozens of iterations.</p>
+      <ul>
+        <li>A spinning brush and flexible scoop pull trash in, and a conveyor leads to a storage bin</li>
+        <li>An air-powered origami accordion, folded from waterproof paper, compacts the trash</li>
+        <li>3D-printed treads carry it over different kinds of ground</li>
+        <li>An Arduino Mega runs the motors, with a radio link to a handheld controller</li>
+        <li>Parts cost under $400 in total</li>
+      </ul>
+      <p>Not everything worked: the neoprene belts for the conveyor and door slipped and tore. We wrote up the design and what we learned, including testing materials before committing to them, in a white paper I co-authored.</p>
+      <figure><img src="images/cleanup-bot-cad.webp" width="1200" height="738" loading="lazy" alt="CAD model of the Cleanup Bot 9000"><figcaption>CAD model of the full assembly</figcaption></figure>
     </div>
   </dialog>
 
