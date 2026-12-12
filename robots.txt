@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ytevetmarkelevich.github.io/sitemap.xml
